@@ -1,0 +1,27 @@
+# Dataset (~200MB, dilarang di-upload sesuai brief)
+data_proyek/
+
+# Checkpoint Jupyter
+.ipynb_checkpoints/
+
+# Log & metastore Hadoop/Spark
+*.log
+logs/
+metastore_db/
+derby.log
+spark-warehouse/
+hadoop.log*
+
+# Output data/parquet besar
+output/
+hasil/
+*.parquet
+
+# Junk OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Lain-lain
+__pycache__/
+*.pyc
